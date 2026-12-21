@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Supplement Sales Analysis</title><desc id="desc">Sales and Marketing Intelligence Dashboard</desc>
+<rect width="1200" height="350" rx="18" fill="#13263D"/>
+<rect x="572" y="30" width="56" height="56" rx="12" fill="#203B55"/>
+<g fill="none" stroke="#FB923C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M586 70V47M586 70H615"/><path d="M592 63l8-8 6 3 9-11M609 47h6v6"/></g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="600" y="137" font-size="42" font-weight="700" fill="#FFFFFF">Supplement Sales Analysis</text>
+<text x="600" y="176" font-size="23" font-weight="600" fill="#FDBA74">Sales &amp; Marketing Intelligence Dashboard</text>
+<path d="M468 196h264" stroke="#EE6123" stroke-width="3" stroke-linecap="round"/>
+<text x="600" y="225" font-size="18" fill="#E2E8F0">Business Intelligence · Marketing Analytics · Data Storytelling</text>
+<path d="M220 247h760" stroke="#344B61" stroke-width="1"/>
+<g font-size="28" font-weight="700" fill="#FFFFFF"><text x="340" y="287">20K</text><text x="600" y="287">15</text><text x="860" y="287">6</text></g>
+<g font-size="15" fill="#CBD5E1"><text x="340" y="310">DATA RECORDS</text><text x="600" y="310">INDIAN STATES</text><text x="860" y="310">REPORT PAGES</text></g>
+<path d="M470 265v44M730 265v44" stroke="#344B61" stroke-width="1"/>
+</g></svg>
