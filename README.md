@@ -119,6 +119,15 @@ The report uses a central sales table with supporting dimensions for date, custo
 - DAX measures for revenue, order value, discount indicators, predicted conversion and customer metrics.
 - Date and brand filters, page navigation and dedicated report views.
 
+## Technical Documentation
+
+Explore the detailed analytical and technical
+documentation behind this project.
+
+- [Dataset Documentation](docs/dataset.md)
+- [Data Model & DAX Measures](docs/data-model.md)
+- [Business Insights & Recommendations](docs/business-insights.md)
+
 ## Technology Stack
 
 **Power BI Desktop · Power Query · DAX · CSV · Dimensional modelling · Data visualization**
@@ -133,6 +142,9 @@ Supplement-Sales-Analysis/
 ├── data/
 │   └── india_supplements_sales.csv
 └── docs/
+    ├── dataset.md
+    ├── data-model.md
+    ├── business-insights.md
     ├── banner.svg
     └── screenshots/
         ├── executive-view.png
